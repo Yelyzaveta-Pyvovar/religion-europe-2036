@@ -1,0 +1,7 @@
+dimension,scenario,point,lo,hi
+believing,trend,0.186,0.153,0.216
+believing,frozen,0.19,0.158,0.22
+belonging,trend,0.238,0.205,0.278
+belonging,frozen,0.243,0.21,0.282
+practice,trend,0.072,0.056,0.097
+practice,frozen,0.073,0.057,0.098

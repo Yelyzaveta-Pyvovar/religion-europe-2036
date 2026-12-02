@@ -1,0 +1,7 @@
+dimension,scenario,point,lo,hi,year,actual,naive_2012,error_pp,naive_error_pp,actual_in_range
+believing,trend,0.305,0.234,0.385,2022,0.294,0.395,1.091,10.149,True
+believing,frozen,0.307,0.238,0.386,2022,0.294,0.395,1.374,10.149,True
+belonging,trend,0.101,0.073,0.139,2022,0.376,0.361,-27.512,-1.564,False
+belonging,frozen,0.107,0.079,0.145,2022,0.376,0.361,-26.887,-1.564,False
+practice,trend,0.102,0.071,0.145,2022,0.124,0.169,-2.128,4.502,True
+practice,frozen,0.104,0.073,0.146,2022,0.124,0.169,-1.992,4.502,True
